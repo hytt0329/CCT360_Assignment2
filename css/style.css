@@ -1,0 +1,31 @@
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+:root {
+    --bs-primary: #47624A;
+    --bs-primary-rgb: 71, 98, 74;
+}
+.card, .card-title, .card-text {
+    color: #70452E;
+}
+.btn-solid.theme-primary {
+    background-color: #47624A;
+    border-color: #47624A;
+    color: white;
+}
+.btn-solid.theme-primary:hover {
+    background-color: #344A37;
+    border-color: #344A37;
+}
+.site-footer {
+    background-color: #342A23;
+    color: #F5EBDD;
+}
+

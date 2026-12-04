@@ -1,0 +1,473 @@
+<!--AI Declaration: product descriptive text are AI generate
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Door Collection</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css"/> 
+    <link rel="stylesheet" href="css/style.css"/>
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+
+<!-----------NavBar-------------->    
+<nav class="navbar md:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Doors</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <div class="drawer-title" id="navbarNavLabel">Menu</div>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+
+
+<main>
+    <h1 class="text-center mt-5">Explore Our Door Collection</h1>
+<!-------------Carousel---------------->
+<div class="container mt-5">
+    <div id="carouselExample" class="carousel carousel-overlay slide">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <img src="images/banner1.jpeg" class="d-block w-100" alt="Contemporary double doors complementing a spacious entryway">
+    </div>
+    <div class="carousel-item">
+      <img src="images/banner2.jpeg" class="d-block w-100" alt="Elegant glass-panel door allowing natural light into an interior">
+    </div>
+    <div class="carousel-item">
+      <img src="images/banner3.jpeg" class="d-block w-100" alt="Modern wooden entrance door in a minimalist home">
+    </div>
+  </div>
+  <div class="carousel-overlay-controls">
+    <div>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2 class="text-center mt-5">Discover Our Doors</h2>
+
+
+<!--------Card Gallery--------->
+
+<div class="container mt-5">
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-12 md:col-6 lg:col-4">
+            <section class="card h-100" style="color:brown">
+                <img src="images/w1.jpg" class="card-img-top" alt="Heritage Arch">
+
+                <div class="card-body">
+                    <h3 class="card-title">Heritage Arch</h3>
+                    <p class="card-text">A charming entrance inspired by traditional craftsmanship.</p>
+
+                    <!-- Accordion -->
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Description
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 16 16" fill="none"
+                                     stroke="currentColor" stroke-linecap="round"
+                                     stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6"/>
+                                </svg>
+                            </summary>
+                            <div class="accordion-body">
+                                <p class="card-text">
+                                    A sage-green wooden double door featuring geometric carvings,
+                                    an arched frame, and decorative iron hinges.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Button -->
+                    <button type="button" class="btn-solid theme-primary"
+                            onclick="document.getElementById('Dialog1').showModal()">
+                        Learn more
+                    </button>
+
+                    <!-- Dialog -->
+                    <dialog class="dialog" id="Dialog1">
+                        <div class="dialog-header">
+                            <h3 class="dialog-title">Heritage Arch</h3>
+                            <button type="button" class="btn-close"
+                                    onclick="document.getElementById('Dialog1').close()"
+                                    aria-label="Close"></button>
+                        </div>
+                        <div class="dialog-body">
+                            <p>
+                                Inspired by traditional craftsmanship, Heritage Arch combines
+                                distinctive chevron patterns with decorative iron hinges for
+                                a charming, character-filled entrance.
+                            </p>
+                        </div>
+                        <div class="dialog-footer">
+                            <button type="button" class="btn-solid theme-secondary"
+                                    onclick="document.getElementById('Dialog1').close()">
+                                Close
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </section>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 md:col-6 lg:col-4">
+            <section class="card h-100" style="color:brown">
+                <img src="images/w2.jpg" class="card-img-top" alt="Classic Grandeur">
+
+                <div class="card-body">
+                    <h3 class="card-title">Classic Grandeur</h3>
+                    <p class="card-text">A sophisticated double-door design with timeless elegance.</p>
+
+                    <!-- Accordion -->
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Description
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 16 16" fill="none"
+                                     stroke="currentColor" stroke-linecap="round"
+                                     stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6"/>
+                                </svg>
+                            </summary>
+                            <div class="accordion-body">
+                                <p class="card-text">
+                                    A charcoal-grey double door with classic panel detailing
+                                    and an imposing architectural presence.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Button -->
+                    <button type="button" class="btn-solid theme-primary"
+                            onclick="document.getElementById('Dialog2').showModal()">
+                        Learn more
+                    </button>
+
+                    <!-- Dialog -->
+                    <dialog class="dialog" id="Dialog2">
+                        <div class="dialog-header">
+                            <h3 class="dialog-title">Classic Grandeur</h3>
+                            <button type="button" class="btn-close"
+                                    onclick="document.getElementById('Dialog2').close()"
+                                    aria-label="Close"></button>
+                        </div>
+                        <div class="dialog-body">
+                            <p>
+                                Classic Grandeur draws inspiration from historic European
+                                architecture, pairing symmetrical door panels with an
+                                elegant, formal entrance design.
+                            </p>
+                        </div>
+                        <div class="dialog-footer">
+                            <button type="button" class="btn-solid theme-secondary"
+                                    onclick="document.getElementById('Dialog2').close()">
+                                Close
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </section>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 md:col-6 lg:col-4">
+            <section class="card h-100" style="color:brown">
+                <img src="images/w3.jpg" class="card-img-top" alt="Modern Glide">
+
+                <div class="card-body">
+                    <h3 class="card-title">Modern Glide</h3>
+                    <p class="card-text">A sleek glass entrance designed for modern spaces.</p>
+
+                    <!-- Accordion -->
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Description
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 16 16" fill="none"
+                                     stroke="currentColor" stroke-linecap="round"
+                                     stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6"/>
+                                </svg>
+                            </summary>
+                            <div class="accordion-body">
+                                <p class="card-text">
+                                    A contemporary glass sliding entrance with clean lines
+                                    and a minimalist appearance.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Button -->
+                    <button type="button" class="btn-solid theme-primary"
+                            onclick="document.getElementById('Dialog3').showModal()">
+                        Learn more
+                    </button>
+
+                    <!-- Dialog -->
+                    <dialog class="dialog" id="Dialog3">
+                        <div class="dialog-header">
+                            <h3 class="dialog-title">Modern Glide</h3>
+                            <button type="button" class="btn-close"
+                                    onclick="document.getElementById('Dialog3').close()"
+                                    aria-label="Close"></button>
+                        </div>
+                        <div class="dialog-body">
+                            <p>
+                                Modern Glide showcases a streamlined automatic sliding-door
+                                design, ideal for creating a welcoming visual connection
+                                between indoor and outdoor commercial spaces.
+                            </p>
+                        </div>
+                        <div class="dialog-footer">
+                            <button type="button" class="btn-solid theme-secondary"
+                                    onclick="document.getElementById('Dialog3').close()">
+                                Close
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </section>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-12 md:col-6 lg:col-4">
+            <section class="card h-100" style="color:brown">
+                <img src="images/w4.jpg" class="card-img-top" alt="Vintage Elegance">
+
+                <div class="card-body">
+                    <h3 class="card-title">Vintage Elegance</h3>
+                    <p class="card-text">A vintage-inspired double door adorned with decorative ironwork and glass accents.</p>
+
+                    <!-- Accordion -->
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Description
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 16 16" fill="none"
+                                     stroke="currentColor" stroke-linecap="round"
+                                     stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6"/>
+                                </svg>
+                            </summary>
+                            <div class="accordion-body">
+                                <p class="card-text">
+                                    Vintage Elegance celebrates ornamental architectural details, with intricate metal patterns and traditional proportions that evoke a timeless historic aesthetic.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Button -->
+                    <button type="button" class="btn-solid theme-primary"
+                            onclick="document.getElementById('Dialog4').showModal()">
+                        Learn more
+                    </button>
+
+                    <!-- Dialog -->
+                    <dialog class="dialog" id="Dialog4">
+                        <div class="dialog-header">
+                            <h3 class="dialog-title">Vintage Elegance</h3>
+                            <button type="button" class="btn-close"
+                                    onclick="document.getElementById('Dialog4').close()"
+                                    aria-label="Close"></button>
+                        </div>
+                        <div class="dialog-body">
+                            <p>
+                                Vintage Elegance features intricate decorative ironwork
+                                and elegant glass panels, bringing a timeless,
+                                classic charm to any entrance.
+                            </p>
+                        </div>
+                        <div class="dialog-footer">
+                            <button type="button" class="btn-solid theme-secondary"
+                                    onclick="document.getElementById('Dialog4').close()">
+                                Close
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </section>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-12 md:col-6 lg:col-4">
+            <section class="card h-100" style="color:brown">
+                <img src="images/w5.jpg" class="card-img-top" alt="Garden Retreat">
+
+                <div class="card-body">
+                    <h3 class="card-title">Garden Retreat</h3>
+                    <p class="card-text">A navy-blue French double door framed by soft white arches and lush greenery.</p>
+
+                    <!-- Accordion -->
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Description
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 16 16" fill="none"
+                                     stroke="currentColor" stroke-linecap="round"
+                                     stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6"/>
+                                </svg>
+                            </summary>
+                            <div class="accordion-body">
+                                <p class="card-text">
+                                    Garden Retreat features elegant navy-blue French double doors with glass panels, framed by soft white arches and lush greenery. Its classic design creates a peaceful and welcoming entrance, bringing natural charm to any home.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Button -->
+                    <button type="button" class="btn-solid theme-primary"
+                            onclick="document.getElementById('Dialog5').showModal()">
+                        Learn more
+                    </button>
+
+                    <!-- Dialog -->
+                    <dialog class="dialog" id="Dialog5">
+                        <div class="dialog-header">
+                            <h2 class="dialog-title">Garden Retreat</h2>
+                            <button type="button" class="btn-close"
+                                    onclick="document.getElementById('Dialog5').close()"
+                                    aria-label="Close"></button>
+                        </div>
+                        <div class="dialog-body">
+                            <p>
+                                Garden Retreat combines beautiful navy-blue French
+                                doors with glass panels and a soft white arched frame,
+                                creating a peaceful and inviting entrance surrounded
+                                by natural greenery.
+                            </p>
+                        </div>
+                        <div class="dialog-footer">
+                            <button type="button" class="btn-solid theme-secondary"
+                                    onclick="document.getElementById('Dialog5').close()">
+                                Close
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </section>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-12 md:col-6 lg:col-4">
+            <section class="card h-100" style="color:brown">
+                <img src="images/w6.jpg" class="card-img-top" alt="Urban Entry">
+
+                <div class="card-body">
+                    <h3 class="card-title">Urban Entry</h3>
+                    <p class="card-text">A dark wood-and-glass double door set against a modern tiled exterior.</p>
+
+                    <!-- Accordion -->
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Description
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 16 16" fill="none"
+                                     stroke="currentColor" stroke-linecap="round"
+                                     stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6"/>
+                                </svg>
+                            </summary>
+                            <div class="accordion-body">
+                                <p class="card-text">
+                                   Urban Entry emphasizes simple geometry, warm-toned glass, and understated finishes, offering a contemporary look suited to urban architecture.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Button -->
+                    <button type="button" class="btn-solid theme-primary"
+                            onclick="document.getElementById('Dialog6').showModal()">
+                        Learn more
+                    </button>
+
+                    <!-- Dialog -->
+                    <dialog class="dialog" id="Dialog6">
+                        <div class="dialog-header">
+                            <h2 class="dialog-title">Urban Entry</h2>
+                            <button type="button" class="btn-close"
+                                    onclick="document.getElementById('Dialog6').close()"
+                                    aria-label="Close"></button>
+                        </div>
+                        <div class="dialog-body">
+                            <p>
+                                Urban Entry combines dark wood finishes with
+                                sleek glass panels to create a modern and
+                                sophisticated entrance. Its clean lines and
+                                minimalist design make it ideal for contemporary
+                                homes and urban spaces.
+                            </p>
+                        </div>
+                        <div class="dialog-footer">
+                            <button type="button" class="btn-solid theme-secondary"
+                                    onclick="document.getElementById('Dialog6').close()">
+                                Close
+                            </button>
+                        </div>
+                    </dialog>
+                </div>
+            </section>
+        </div>
+
+    </div>
+</div>
+</main>
+
+<footer class="container mt-5">
+    <p class="site-footer p-3 border text-center">
+        © 2026 All Rights Reserved
+    </p>
+</footer>
+
+</body>
+</html>
