@@ -55,3 +55,28 @@ themeBtn.addEventListener("click", () => {
     themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
     themeBtn.setAttribute("aria-pressed", goDark);
 });
+
+// Save button and saved counter - Lab 7 & 8 Part C
+// and Week 11 class walkthrough.
+
+const savedIds = [];
+const savedCount = document.querySelector("#savedCount");
+
+// Toggle Save/Saved buttons and update the saved counter.
+tourList.addEventListener("click", event => {
+    const btn = event.target.closest(".save-btn");
+    if (!btn) return;
+
+    const id = Number(btn.dataset.id);
+    const isSaved = btn.classList.toggle("is-saved");
+    btn.textContent = isSaved ? "Saved" : "Save";
+    btn.setAttribute("aria-pressed", isSaved);
+
+    if (isSaved) {
+        savedIds.push(id);
+    } else {
+        savedIds.splice(savedIds.indexOf(id), 1);
+    }
+
+    savedCount.textContent = savedIds.length;
+});
