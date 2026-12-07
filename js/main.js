@@ -20,7 +20,7 @@ function cardHTML(item) {
 
                     <div class="card-buttons mt-auto">
 
-                        <a href="detail.html?id=${item.id}"
+                        <a href="detail.html"
                            class="btn-solid theme-primary">
                             Details
                         </a>
@@ -41,7 +41,10 @@ function cardHTML(item) {
 // Draw the cards into #tourList - Lab 7 & 8 Part C.
 
 const tourList = document.querySelector("#tourList");
-tourList.innerHTML = doors.map(cardHTML).join("");
+
+if (tourList) {
+    tourList.innerHTML = doors.map(cardHTML).join("");
+}
 
 // Dark mode toggle - Lab 7 & 8 Part B and Week 11 walkthrough.
 
@@ -59,24 +62,63 @@ themeBtn.addEventListener("click", () => {
 // Save button and saved counter - Lab 7 & 8 Part C
 // and Week 11 class walkthrough.
 
+// Save button - Week 11 walkthrough
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
-// Toggle Save/Saved buttons and update the saved counter.
-tourList.addEventListener("click", event => {
-    const btn = event.target.closest(".save-btn");
-    if (!btn) return;
+if (tourList) {
 
-    const id = Number(btn.dataset.id);
-    const isSaved = btn.classList.toggle("is-saved");
-    btn.textContent = isSaved ? "Saved" : "Save";
-    btn.setAttribute("aria-pressed", isSaved);
+    tourList.addEventListener("click", event => {
+        const btn = event.target.closest(".save-btn");
+        if (!btn) return;
 
-    if (isSaved) {
-        savedIds.push(id);
-    } else {
-        savedIds.splice(savedIds.indexOf(id), 1);
-    }
+        const id = Number(btn.dataset.id);
+        const isSaved = btn.classList.toggle("is-saved");
+        btn.textContent = isSaved ? "Saved" : "Save";
+        btn.setAttribute("aria-pressed", isSaved);
 
-    savedCount.textContent = savedIds.length;
-});
+        if (isSaved) {
+            savedIds.push(id);
+        } else {
+            savedIds.splice(savedIds.indexOf(id), 1);
+        }
+
+        savedCount.textContent = savedIds.length;
+    });
+
+}
+// Read more / Show less
+// Adapted from Lab 7 & 8 Part B, lines 18-31.
+
+const moreInfo = document.querySelector("#moreInfo");
+const readMoreBtn = document.querySelector("#readMoreBtn");
+
+if (readMoreBtn) {
+
+    readMoreBtn.addEventListener("click", () => {
+        const hideStatus = moreInfo.classList.toggle("d-none");
+
+        if (hideStatus == true) {
+            readMoreBtn.textContent = "Read more";
+            readMoreBtn.setAttribute("aria-expanded", "false");
+        } else {
+            readMoreBtn.textContent = "Show less";
+            readMoreBtn.setAttribute("aria-expanded", "true");
+        }
+    });
+
+}
+
+// Live character counter 
+// Adapted from Lab 7 DOM manipulation and event listeners.
+
+const message = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
+
+if (message) {
+
+    message.addEventListener("input", () => {
+        charCount.textContent = `${message.value.length} / 500 characters`;
+    });
+
+}
