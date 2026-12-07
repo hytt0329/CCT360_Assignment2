@@ -42,3 +42,16 @@ function cardHTML(item) {
 
 const tourList = document.querySelector("#tourList");
 tourList.innerHTML = doors.map(cardHTML).join("");
+
+// Dark mode toggle - Lab 7 & 8 Part B and Week 11 walkthrough.
+
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click", () => {
+    const root = document.documentElement;
+    const goDark = root.getAttribute("data-bs-theme") !== "dark";
+
+    root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+    themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+    themeBtn.setAttribute("aria-pressed", goDark);
+});
