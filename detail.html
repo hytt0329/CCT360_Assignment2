@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Door Details</title>
+
+    <!-- Google Fonts based on Figma -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Inter&family=Playfair+Display&display=swap">
+
+    <!-- CSS files -->
+    <link rel="stylesheet" href="css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="css/style.css"/>
+
+    <!-- JavaScript files - Lab 7 & 8 -->
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+<!-- Navigation Bar - Adapted from Lab 06 -->
+ <header>
+    <nav class="navbar md:navbar-expand">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">Doors</a>
+
+            <!-- Navigation drawer -->
+            <dialog class="drawer drawer-end"
+                    tabindex="-1"
+                    id="navbarNav"
+                    aria-labelledby="navbarNavLabel">
+
+                <div class="drawer-header">
+                    <div class="drawer-title" id="navbarNavLabel">Menu</div>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close">
+                    </button>
+                </div>
+
+                <div class="drawer-body">
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                           <a class="nav-link active" aria-current="page" href="detail.html">Details</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="contact.html">Contact Us</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </dialog>
+
+            <!-- Controls outside the navigation drawer -->
+            <div class="nav-controls">
+
+                <!-- Dark mode - Lab 7 -->
+                <button type="button"
+                        id="themeBtn"
+                        class="btn-subtle theme-secondary"
+                        aria-pressed="false">
+                    Dark mode
+                </button>
+
+                <!-- Saved counter - Lab 7 -->
+                <div class="saved-status"
+                     role="status"
+                     aria-live="polite">
+                    Saved:
+                    <span id="savedCount">0</span>
+                </div>
+
+                <!-- Mobile navigation button -->
+                <button class="btn-icon navbar-toggler"
+                        type="button"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"
+                          aria-hidden="true"></span>
+                </button>
+
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="container mt-5">
+
+    <h1 class="text-center">Door Details</h1>
+
+    <p class="text-center">
+        Explore the design and features of our doors.
+    </p>
+
+    <!-- Door selection-->
+    <div class="my-5">
+        <label for="doorSelect" class="form-label">
+            Select a door
+        </label>
+    <!---found on boostrap website under form control -select-->
+        <select id="doorSelect" class="form-control">
+            <option value="1">Heritage Arch</option>
+            <option value="2">Classic Grandeur</option>
+            <option value="3">Modern Glide</option>
+            <option value="4">Vintage Elegance</option>
+            <option value="5">Garden Retreat</option>
+            <option value="6">Urban Entry</option>
+            <option value="7">Natural Oak</option>
+            <option value="8">Coastal Welcome</option>
+        </select>
+    </div>
+
+    <!-- Bootstrap 6 responsive layout -->
+    <div class="row g-5">
+
+        <!-- Left column -->
+        <section class="col-12 md:col-8">
+
+            <h2 id="doorTitle">Heritage Arch</h2>
+
+            <p id="doorDescription">
+                A charming entrance inspired by traditional craftsmanship.
+            </p>
+
+            <img id="doorImage"
+                 src="images/w1.jpg"
+                 class="img-fluid rounded-5"
+                 alt="Heritage Arch">
+
+            <!-- Product overview -->
+            <section class="my-5">
+                <h3>Product Overview</h3>
+
+                <p id="moreInfo" class="d-none">
+                This door features geometric carvings, an arched frame
+                and decorative iron hinges inspired by traditional craftsmanship.
+                </p>
+
+                <button type="button"
+                        id="readMoreBtn"
+                        class="btn-solid theme-primary"
+                        aria-controls="moreInfo"
+                        aria-expanded="false">
+                    Read more
+                </button>
+            </section>
+
+            <!-- Accordion - Lab 06 -->
+            <section class="my-5">
+
+                <h3>Frequently Asked Questions</h3>
+
+                <div class="accordion">
+
+                    <details class="accordion-item">
+                        <summary class="accordion-header">
+                            What material is used?
+                        </summary>
+
+                        <div class="accordion-body">
+                            <p id="faqMaterial">Wood</p>
+                        </div>
+                    </details>
+
+                    <details class="accordion-item">
+                        <summary class="accordion-header">
+                            What colour is this door?
+                        </summary>
+
+                        <div class="accordion-body">
+                            <p id="faqColour">Sage Green</p>
+                        </div>
+                    </details>
+
+                </div>
+            </section>
+
+            <section class="my-5">
+                <h3>Key Features</h3>
+
+                <ul>
+                    <li>Distinctive architectural design</li>
+                    <li>Decorative entrance features</li>
+                    <li>Unique material and colour combinations</li>
+                </ul>
+            </section>
+
+        </section>
+
+        <!-- Right column -->
+        <aside class="col-12 md:col-4">
+
+            <div class="card">
+                <div class="card-body">
+
+                    <h2 class="card-title">Specifications</h2>
+
+                    <!-- Custom CSS Grid - Week 4 -->
+                    <div class="specification-grid">
+
+                        <div>
+                            <strong>Category</strong>
+                            <p id="doorCategory">Traditional</p>
+                        </div>
+
+                        <div>
+                            <strong>Material</strong>
+                            <p id="doorMaterial">Wood</p>
+                        </div>
+
+                        <div>
+                            <strong>Colour</strong>
+                            <p id="doorColour">Sage Green</p>
+                        </div>
+
+                        <div>
+                            <strong>Collection</strong>
+                            <p>Doors</p>
+                        </div>
+
+                    </div>
+
+                    <a href="contact.html"
+                       class="btn-solid theme-primary">
+                        Contact Us
+                    </a>
+
+                </div>
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<!-- Footer - Adapted from Lab 06 -->
+<footer class="site-footer mt-5">
+
+    <div class="container text-center">
+
+        <p>Doors</p>
+
+        <p>© 2026 All Rights Reserved</p>
+
+        <a class="nav-link" href="contact.html">
+            Contact Us
+        </a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
