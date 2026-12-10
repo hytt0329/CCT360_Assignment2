@@ -1,6 +1,6 @@
 // Product data - adapted from Lab 7 Part C
 // and Week 11 class walkthrough.
-// Each object represents one door.
+// Each object represents a product card, with each door details.
 
 const doors = [
     {

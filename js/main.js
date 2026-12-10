@@ -1,5 +1,5 @@
-// Generate product cards - adapted from Lab 7 & 8 Part C
-// and Week 11 class walkthrough.
+// Create each product card using information from data.js.
+// Adapted from Lab 7 & 8 Part C.
 
 function cardHTML(item) {
     return `
@@ -38,16 +38,14 @@ function cardHTML(item) {
         </div>`;
 }
 
-// Draw the cards into #tourList - Lab 7 & 8 Part C.
-
+// Generate product cards on index.html
 const tourList = document.querySelector("#tourList");
 
 if (tourList) {
     tourList.innerHTML = doors.map(cardHTML).join("");
 }
 
-// Dark mode toggle - Lab 7 & 8 Part B and Week 11 walkthrough.
-
+// Dark mode toggle 
 const themeBtn = document.querySelector("#themeBtn");
 
 themeBtn.addEventListener("click", () => {
@@ -59,10 +57,8 @@ themeBtn.addEventListener("click", () => {
     themeBtn.setAttribute("aria-pressed", goDark);
 });
 
-// Save button and saved counter - Lab 7 & 8 Part C
-// and Week 11 class walkthrough.
 
-// Save button - Week 11 walkthrough
+// Save button feature in main page/index.html
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
@@ -87,8 +83,8 @@ if (tourList) {
     });
 
 }
-// Read more / Show less
-// Adapted from Lab 7 & 8 Part B, lines 18-31.
+// Read more / Show less feature for detail page
+// Adapted from Lab 7 & 8 Part B.
 
 const moreInfo = document.querySelector("#moreInfo");
 const readMoreBtn = document.querySelector("#readMoreBtn");
@@ -106,10 +102,9 @@ if (readMoreBtn) {
             readMoreBtn.setAttribute("aria-expanded", "true");
         }
     });
-
 }
 
-// Live character counter 
+// Character count in contact page
 // Adapted from Lab 7 DOM manipulation and event listeners.
 
 const message = document.querySelector("#message");

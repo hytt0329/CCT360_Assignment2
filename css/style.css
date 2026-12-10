@@ -12,7 +12,7 @@
     --bs-primary-border: var(--primary);
     --bs-primary-contrast: var(--text);
 
-    /* Spacing */
+/* Spacing */
     --space-small: 8px;
     --space-medium: 16px;
     --space-large: 24px;
@@ -77,31 +77,8 @@ h1, h2 {
     color: var(--text);
 }
 
-/* Mobile navigation controls */
-@media (max-width: 767px) {
-    .navbar {
-        padding: 8px;
-    }
 
-    .nav-controls {
-        gap: 6px;
-    }
-
-    #themeBtn {
-        font-size: 12px;
-        padding: 6px 8px;
-    }
-
-    .saved-status {
-        font-size: 12px;
-    }
-
-    .drawer .nav-link {
-        color: var(--dark);
-    }
-}
-
-/* Carousel */
+/*Carousel */
 .carousel-inner {
     border-radius: var(--radius-carousel);
 }
@@ -112,7 +89,7 @@ h1, h2 {
     object-fit: cover;
 }
 
-/* Product cards */
+/*Product cards */
 .card {
     background-color: var(--background);
     border: 1px solid var(--border);
@@ -139,7 +116,7 @@ h1, h2 {
     font-size: 16px;
 }
 
-/* Primary buttons */
+/*Primary buttons */
 .btn-solid.theme-primary {
     background-color: var(--primary);
     border-color: var(--primary);
@@ -153,7 +130,7 @@ h1, h2 {
     border-color: #344A37;
 }
 
-/* Outline buttons */
+/*Outline buttons */
 .btn-outline.theme-primary {
     color: var(--primary);
     border-color: var(--primary);
@@ -161,39 +138,39 @@ h1, h2 {
     font-size: 16px;
 }
 
-/* Saved product - adapted from Lab 7 */
+/*Saved product - adapted from Lab 7 */
 .is-saved {
     outline: 3px solid var(--bs-primary-border);
 }
 
-/* Custom Flexbox layout for card buttons */
+/*Custom Flexbox layout for card buttons */
 .card-buttons {
     display: flex;
     gap: var(--space-small);
 }
 
-/* Custom CSS Grid for product specifications */
+/*Custom CSS Grid for product specifications */
 .specification-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-medium);
 }
 
-/* Contact form */
+/*Contact form */
 .form-control {
     border: 1px solid var(--border);
     border-radius: var(--radius-button);
     font-size: 16px;
 }
 
-/* Footer */
+/*Footer */
 .site-footer {
     background-color: var(--dark);
     color: var(--text);
     padding: var(--space-large);
 }
 
-/* Dark mode */
+/*Dark mode */
 [data-bs-theme="dark"] {
     --background: #34302D;
     --dark: #F5EBDD;
@@ -212,10 +189,14 @@ h1, h2 {
     border-color: #B8D0BA;
 }
 
-/* Mobile layout */
+/*Mobile layout*/
 @media (max-width: 767px) {
     h1, h2 {
         font-size: 32px;
+    }
+
+    .navbar {
+        padding: 8px;
     }
 
     .navbar-brand {
@@ -224,6 +205,23 @@ h1, h2 {
 
     .nav-link {
         font-size: 16px;
+    }
+
+    .nav-controls {
+        gap: 6px;
+    }
+
+    #themeBtn {
+        font-size: 12px;
+        padding: 6px 8px;
+    }
+
+    .saved-status {
+        font-size: 12px;
+    }
+
+    .drawer .nav-link {
+        color: var(--dark);
     }
 
     .carousel-item img {
