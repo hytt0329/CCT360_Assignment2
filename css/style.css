@@ -220,9 +220,6 @@ h1, h2 {
         font-size: 12px;
     }
 
-    .drawer .nav-link {
-        color: var(--dark);
-    }
 
     .carousel-item img {
         height: 240px;
@@ -235,4 +232,11 @@ h1, h2 {
     .site-footer {
         text-align: center;
     }
+}
+
+/* Green navigation text when the drawer is open */
+.drawer[open] .nav-link,
+.drawer[open] .nav-link:hover,
+.drawer[open] .nav-link.active {
+    color: var(--primary);
 }
