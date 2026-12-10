@@ -8,4 +8,4 @@ Contact(contact.html):provides a contact form for customer inquiries
 Image sources are mainly retrived from pexel/stock image. 
 
 AI Declaration 
-This assignment used ChatGPT to assist with assignment requirement clarification, code development, debugging, code explanation. 
+This assignment used ChatGPT to assist with assignment requirement clarification, code debugging, code explanation--based on class walkthrough and labs. 
